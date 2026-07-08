@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+
+    <link rel="stylesheet" href="/assests/css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>GitHub Demo Website</h1>
+        <p>Simple HTML, CSS, JS & PHP Project</p>
+    </header>
+
+    <section class="card">
+        <h2>Contact Form</h2>
+
+        <form action="/backend/contact.php" method="POST">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <textarea
+                name="message"
+                placeholder="Enter your message"
+                required
+            ></textarea>
+
+            <button type="submit">Send</button>
+
+        </form>
+    </section>
+
+    <button id="themeBtn">
+        Change Background
+    </button>
+
+<script src="/assests/js/script.js"></script>
+
+</body>
+</html>
